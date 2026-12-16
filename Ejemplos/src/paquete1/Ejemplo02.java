@@ -27,7 +27,7 @@ public class Ejemplo02 {
         
         // arreglo de tipo double
         double[] arreglo2 = new double[5];
-        System.out.println(arreglo2[0]);
+        System.out.println(arreglo2[4]);
         
         // arreglo de tipo String
         String[] arreglo4 = new String[5];
